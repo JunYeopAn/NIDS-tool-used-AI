@@ -14,7 +14,7 @@
 - 특허, 저작권 등록 시도
 
 # 캡스톤디자인1 깃 주소
-
+https://github.com/JunYeopAn/ssucaptone1 
 
 # 캡스톤디자인2 깃 주소
 https://github.com/kms0707/ssucaptone2
